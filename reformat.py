@@ -5,7 +5,7 @@ import re
 
 
 HEADER = re.compile(rb"[ \t]*(\[[^]\r\n]*\]|\{[^}\r\n]*\})")
-CODE_LINE = re.compile(rb"([ \t]*)([0-9A-Fa-f]{8}(?:[ \t]+[0-9A-Fa-f]{8})+)([ \t]*)")
+CODE_LINE = re.compile(rb"[ \t]*[0-9A-Fa-f]{8}(?:[ \t]+[0-9A-Fa-f]{8})+[ \t]*")
 LINE_END = re.compile(rb"\r\n|\n|\r")
 UTF8_BOM = b"\xef\xbb\xbf"
 
@@ -26,9 +26,8 @@ def reformat(data: bytes) -> bytes:
             if output and output[-1].strip():
                 output.append(newline)
             body = header[1]
-        elif code := CODE_LINE.fullmatch(body):
-            leading, words, trailing = code.groups()
-            body = leading + b" ".join(words.split()) + trailing
+        elif CODE_LINE.fullmatch(body):
+            body = b" ".join(body.split())
         output.append(body + (newline if has_end else b""))
 
     while output and not output[-1].strip():

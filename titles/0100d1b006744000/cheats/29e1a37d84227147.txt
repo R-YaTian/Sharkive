@@ -41,7 +41,7 @@
 0000001a
 
 [Crash 1 - All Sapphire Relics (N. Sanity Island)]
-011000000 905722d8
+01100000 905722d8
 00000008
 
 [Crash 1 - Have all Gold Relics (N. Sanity Island)]

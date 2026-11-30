@@ -44,9 +44,3 @@
 
 [Materials required for weapon crafting are not consumed and are not obtained / Not recommended to turn on]
 04000000 038A9270 D503201F
-
-[Unlimited oxygen]
-040B0000 05326430 1E204040
-040B0000 02C46320 1E2703E0
-040B0000 02C46324 1E284808
-040B0000 02C46328 1E2829218 1E282921

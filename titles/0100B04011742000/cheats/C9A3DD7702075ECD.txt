@@ -220,7 +220,7 @@
 [⇣● Quest/Mission Codes ●]
 20000000
 
-[∞ Item & Ammo Pouch (AMS)]
+[∞ Item & Ammo Pouch]
 580F0000 12A6D7C0
 580F1000 00000078
 580F1000 00000020

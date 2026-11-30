@@ -85,7 +85,7 @@
 [无限核心(关)]
 04000000 015154D0 B901F109
 
-[Cores Max Lvl. after Upgrade (AMS Only)]
+[Cores Max Lvl. after Upgrade]
 580C0000 04573D98
 580C1000 000000B8
 580C1000 00000298
