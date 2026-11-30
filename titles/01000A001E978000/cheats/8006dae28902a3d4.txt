@@ -3,4 +3,4 @@
 [Cheats by TomSwitch v]
 
 [inf double jump]
-04000000 034EEACC 00000002 
+04000000 034EEACC 00000002
