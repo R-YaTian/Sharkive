@@ -1,0 +1,53 @@
+diff --git a/nut/Titles.py b/nut/Titles.py
+index 03dd2c6fe689a822fc12a9c8d6c3984fc4ee6069..10d1c24ddc7d479d89a2d0e35b5c9d8ad78b1687 100644
+--- a/nut/Titles.py
++++ b/nut/Titles.py
+@@ -42,7 +42,7 @@ def data(region=None, language=None):
+ 				except BaseException:
+ 					pass
+ 
+-				url = 'https://raw.githubusercontent.com/blawar/titledb/master/%s.%s.json' % (region, language)
++				url = 'https://raw.githubusercontent.com/borntohonk/titledb/master/%s.%s.json' % (region, language)
+ 				# https://raw.githubusercontent.com/blawar/nut/master/titledb/HK.zh.json
+ 				nut.downloadFile(url, filePath)
+ 				if os.path.isfile(filePath):
+diff --git a/nut/__init__.py b/nut/__init__.py
+index f17f42313f064a06bb9f9127ce4daadd89a8757f..ea5d2fb84eea130509b8ac508617ef26623739f8 100644
+--- a/nut/__init__.py
++++ b/nut/__init__.py
+@@ -947,7 +947,7 @@ def organize():
+ 	Nsps.removeEmptyDir('.', False)
+ 	Nsps.save()
+ 
+-def export(file, cols=['id', 'rightsId', 'isUpdate', 'isDLC', 'isDemo', 'baseName', 'name', 'version', 'region']):
++def export(file, cols=['id', 'name', 'region']):
+ 	# def export(file, cols = ['rightsId', 'key', 'name']):
+ 	initTitles()
+ 	Titles.export(file, cols)
+diff --git a/requirements.txt b/requirements.txt
+index eaa52a1b3a11a948ec3cfb5a6348bec2080eafc5..d02c2a0367a700a4a70cc19ed61e1414f17ac5ed 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -10,16 +10,16 @@ google-auth-oauthlib~=0.4.6
+ pycryptodome~=3.14.1
+ pycryptoplus~=0.0.1
+ pyopenssl~=22.0.0
+-Flask~=2.0.3
+-Pillow~=10.4.0
+-zstandard==0.15.2
+-future~=0.18.2
++Flask
++Pillow
++zstandard
++future
+ asn1~=2.4.2
+ filelock~=3.4.2
+ Unidecode~=1.3.2
+-pycurl~=7.44.1; sys_platform != 'win32'
++pycurl
+ qt-range-slider~=0.2.7
+ watchdog~=2.1.6
+ certifi>=2021.5.30
+ humanize~=3.14
+-markupsafe==2.0.1
++markupsafe

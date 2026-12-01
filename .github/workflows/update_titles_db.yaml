@@ -1,0 +1,67 @@
+name: Update titles database
+
+on:
+  workflow_call:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-titles-db-switch
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_BRANCH: switch
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Check out the database branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ env.DATABASE_BRANCH }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+
+      - name: Check out NUT
+        uses: actions/checkout@v7
+        with:
+          repository: blawar/nut
+          path: nut
+          persist-credentials: false
+
+      - name: Apply patch and install dependencies
+        working-directory: nut
+        run: |
+          git apply ../nut.patch
+          sudo apt-get update
+          sudo apt-get install -y libcurl4-openssl-dev libssl-dev libusb-1.0-0-dev
+          python -m pip install -r requirements.txt
+
+      - name: Import and export titles
+        working-directory: nut
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          python nut.py --import-region HK --language zh
+          python nut.py --export titles_db.csv
+
+      - name: Commit and push the database if changed
+        run: |
+          cp nut/titles_db.csv db/titles_db.csv
+          git add -- db/titles_db.csv
+          if git diff --cached --quiet -- db/titles_db.csv; then
+            echo "The titles database is already up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update titles_db.csv [ci skip]'
+          git push origin "HEAD:refs/heads/$DATABASE_BRANCH"

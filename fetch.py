@@ -164,7 +164,7 @@ def merge_cheats(src_dir, dest_dir):
             src_cheats_dir = title_dir / "cheats"
             if not src_cheats_dir.is_dir():
                 msg = f"Warning: Folder '{folder_name}' does not have cheats subfolder, skipped"
-                warnings.append(msg)
+                # warnings.append(msg)
                 continue
 
             dest_title_dir = dest_switch_dir / title_dir.name
