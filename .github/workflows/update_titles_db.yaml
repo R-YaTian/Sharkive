@@ -1,0 +1,12 @@
+name: Update titles database
+
+on:
+  schedule:
+    - cron: '0 1 * * 0' # Sunday 09:00 in Shanghai
+  workflow_dispatch:
+
+jobs:
+  update:
+    permissions:
+      contents: write
+    uses: R-YaTian/Sharkive/.github/workflows/update_titles_db.yaml@switch
