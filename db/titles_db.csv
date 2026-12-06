@@ -996,6 +996,7 @@ id|name|region
 0100065013F20000|Lawnmower Game: Racing|US
 010006501A8D8000|《NBA 2K24》Kobe Bryant版|HK
 010006502646A000|Fast Food Van Simulator|HK
+0100065029936000|Alphadia F - Nintendo Switch 2 Edition|HK
 0100066004D68000|This Is the Police|US
 010006600AE9C000|Red's Kingdom|US
 010006600D1C0000|スーパーリアル麻雀PⅤ|JP
@@ -49258,10 +49259,205 @@ id|name|region
 04000CF029E7C000|Order of the Sinking Star|JP
 04000D0027188000|Arcade Archives 2 POLARIS|HK
 04000D2024A7C000|Monster Hunter Wilds|HK
+04000D2024A7D006|獵人外觀裝備「兵之甲冑系列」|HK
+04000D2024A7D007|獵人外觀裝備「劍豪的獨眼」|HK
+04000D2024A7D008|獵人外觀裝備「鬼角假髮」|HK
+04000D2024A7D009|鷺鷹龍裝飾「士兵騎裝」|HK
+04000D2024A7D00A|鷺鷹龍裝飾「將星騎裝」|HK
+04000D2024A7D00B|隨從外觀裝備「足輕貓系列」|HK
+04000D2024A7D00C|飾物「飛鳥風鈴」|HK
+04000D2024A7D00D|動作「戰吼」|HK
+04000D2024A7D00E|動作「去除舊油」|HK
+04000D2024A7D00F|髮型「豪傑束髮」|HK
+04000D2024A7D010|髮型「熟手垂髮」|HK
+04000D2024A7D011|化妝/彩繪「狩獵隈取」|HK
+04000D2024A7D012|化妝/彩繪「櫻梅桃李」|HK
+04000D2024A7D013|貼圖套裝「飛鳥隊套裝」|HK
+04000D2024A7D014|貼圖套裝「沙原魔物套裝」|HK
+04000D2024A7D015|名牌「額外邊框【朝霞與麻葉花紋】」|HK
+04000D2024A7D021|追加動作組合Vol.1|HK
+04000D2024A7D02E|【狩獵支援贈禮】獵人歡迎包|HK
+04000D2024A7D02F|追加獵人外觀裝備「貴族系列」|HK
+04000D2024A7D030|追加獵人外觀裝備「萌芽頭冠」|HK
+04000D2024A7D031|追加鷺鷹龍裝飾「清角騎裝」|HK
+04000D2024A7D032|追加鷺鷹龍裝飾「夜雙角騎裝」|HK
+04000D2024A7D033|追加拍照姿勢組合Vol.1|HK
+04000D2024A7D034|追加化妝/彩繪「一角龍之心」|HK
+04000D2024A7D035|追加自訂帳篷組合Vol.1|HK
+04000D2024A7D036|追加營地用具組合Vol.1|HK
+04000D2024A7D037|追加背景音樂組合Vol.1|HK
+04000D2024A7D038|追加貼圖套裝「調查隊伙伴組合」|HK
+04000D2024A7D039|追加飾物「妖精之光・白輝」|HK
+04000D2024A7D03A|追加飾物「妖精之光・赤輝」|HK
+04000D2024A7D03B|追加飾物「妖精之光・綠輝」|HK
+04000D2024A7D03C|追加飾物「妖精之光・青輝」|HK
+04000D2024A7D03D|追加飾物「妖精之光・紫輝」|HK
+04000D2024A7D03E|追加飾物「妖精之光・桃輝」|HK
+04000D2024A7D03F|阿爾瑪服裝「新大陸調查團服裝」|HK
+04000D2024A7D040|追加拍照姿勢組合Vol.2|HK
+04000D2024A7D041|追加動作「滑跪慶祝」|HK
+04000D2024A7D042|追加動作「鷺鷹龍站起來！」|HK
+04000D2024A7D043|阿爾瑪服裝「書記隊大衣」|HK
+04000D2024A7D044|追加動作組合Vol.2|HK
+04000D2024A7D045|追加飾物「跳舞白貓陶偶」|HK
+04000D2024A7D046|追加飾物「長長白貓陶偶」|HK
+04000D2024A7D047|追加飾物「跳舞黑貓陶偶」|HK
+04000D2024A7D048|追加飾物「長長黑貓陶偶」|HK
+04000D2024A7D049|阿爾瑪服裝「花舞春下裳」|HK
+04000D2024A7D04A|追加鷺鷹龍裝飾「錦繡龍騎裝」|HK
+04000D2024A7D04B|追加動作組合Vol.3|HK
+04000D2024A7D04C|追加貼圖套裝「花舞交流組合」|HK
+04000D2024A7D04D|追加飾物「花舞捧花・白」|HK
+04000D2024A7D04E|追加飾物「花舞捧花・彩」|HK
+04000D2024A7D04F|追加飾物「白貓土鈴」|HK
+04000D2024A7D050|追加飾物「黑貓土鈴」|HK
+04000D2024A7D051|追加阿爾瑪服裝「春麗服裝【SF6】」|HK
+04000D2024A7D052|追加阿爾瑪服裝「嘉米服裝【SF6】」|HK
+04000D2024A7D053|追加動作「SF6 波動拳」|HK
+04000D2024A7D054|追加動作「SF6 昇龍拳」|HK
+04000D2024A7D055|追加動作「SF6 龍捲旋風腳」|HK
+04000D2024A7D056|追加貼圖套裝「Street Fighter 6套裝」|HK
+04000D2024A7D057|追加飾物「小小布蘭卡玩偶」|HK
+04000D2024A7D058|追加獵人外觀裝備「街舞貓系列」|HK
+04000D2024A7D059|追加髮型「狂野髒辮」|HK
+04000D2024A7D05A|追加髮型「俐落高層次鮑伯」|HK
+04000D2024A7D05B|追加化妝/彩繪「卡通睫毛」|HK
+04000D2024A7D05C|追加化妝/彩繪「火焰彩繪」|HK
+04000D2024A7D05D|追加動作組合Vol.4|HK
+04000D2024A7D05E|追加動作組合Vol.5|HK
+04000D2024A7D05F|追加貼圖套裝「諸位莫利巴組合」|HK
+04000D2024A7D060|追加飾物「歌鴞氣球・泡」|HK
+04000D2024A7D061|追加飾物「歌鴞氣球・美」|HK
+04000D2024A7D062|追加飾物「歌鴞氣球・舞」|HK
+04000D2024A7D063|追加飾物「歌鴞氣球・金」|HK
+04000D2024A7D064|追加飾物「歌鴞氣球・愛」|HK
+04000D2024A7D065|追加飾物「歌鴞氣球・彩」|HK
+04000D2024A7D066|追加髮型「工匠潔瑪」|HK
+04000D2024A7D067|追加髮型「編輯者阿爾瑪」|HK
+04000D2024A7D068|追加髮型「男孩拿塔」|HK
+04000D2024A7D069|追加動作組合Vol.6|HK
+04000D2024A7D06A|追加飾物「輕盈四葉蜉蝣」|HK
+04000D2024A7D06B|追加飾物「踱步柔毛秧雞」|HK
+04000D2024A7D06C|追加飾物「浮浮愛心」|HK
+04000D2024A7D06D|追加飾物「浮浮幻想」|HK
+04000D2024A7D06E|追加飾物「浮浮閃星」|HK
+04000D2024A7D06F|追加飾物「浮浮回復藥」|HK
+04000D2024A7D070|追加飾物「浮浮全熟肉」|HK
+04000D2024A7D071|追加飾物「浮浮蜂蜜」|HK
+04000D2024A7D072|追加阿爾瑪服裝「暑氣沸騰夏日斗篷」|HK
+04000D2024A7D073|追加鷺鷹龍裝飾「炎鳳像騎裝」|HK
+04000D2024A7D074|追加潔瑪服裝「暑氣滾滾夏日工衣」|HK
+04000D2024A7D075|追加艾力克服裝「暑氣全消清涼草帽」|HK
+04000D2024A7D076|追加動作組合Vol.7|HK
+04000D2024A7D077|追加貼圖套裝「火蹈交流組合」|HK
+04000D2024A7D078|追加飾物「火蹈精靈・赤焰」|HK
+04000D2024A7D079|追加飾物「火蹈精靈・藍焰」|HK
+04000D2024A7D07A|追加飾物「火蹈精靈・紫焰」|HK
+04000D2024A7D07B|追加飾物「火蹈精靈・綠焰」|HK
+04000D2024A7D07C|追加飾物「火蹈精靈・桃焰」|HK
+04000D2024A7D07D|追加飾物「火蹈精靈・白焰」|HK
+04000D2024A7D07E|追加飾物「海龍玩偶」|HK
+04000D2024A7D084|追加獵人外觀裝備「毛茸茸獸耳」|HK
+04000D2024A7D085|追加獵人外觀裝備「毛茸茸獸尾」|HK
+04000D2024A7D086|追加鷺鷹龍裝飾「小可愛集合騎裝」|HK
+04000D2024A7D087|追加任務完成動畫「編輯者套裝」|HK
+04000D2024A7D088|追加任務完成動畫「工匠套裝」|HK
+04000D2024A7D089|隨從外觀裝備「凝視貓系列」|HK
+04000D2024A7D08A|追加飾物「刺花禮服玩偶・赤」|HK
+04000D2024A7D08B|追加飾物「刺花禮服玩偶・藍」|HK
+04000D2024A7D08C|追加飾物「刺花禮服玩偶・桃」|HK
+04000D2024A7D08D|追加飾物「刺花禮服玩偶・橙」|HK
+04000D2024A7D08E|追加飾物「刺花禮服玩偶・紫」|HK
+04000D2024A7D08F|追加自訂帳篷組合Vol.2|HK
+04000D2024A7D090|追加營地用具組合Vol.2|HK
+04000D2024A7D091|追加背景音樂組合Vol.2|HK
+04000D2024A7D092|追加貼圖套裝「環境生物大集合套裝」|HK
+04000D2024A7D093|追加阿爾瑪服裝「不可思議秋夜女巫」|HK
+04000D2024A7D094|追加艾力克服裝「奇幻變身秋月獸人」|HK
+04000D2024A7D095|追加鷺鷹龍裝飾「驚魂玩偶騎裝」|HK
+04000D2024A7D096|追加動作「隨從魔法」|HK
+04000D2024A7D097|追加動作「魔法掃把」|HK
+04000D2024A7D098|追加飾物「騷靈艾路・白靈」|HK
+04000D2024A7D099|追加飾物「騷靈艾路・橙靈」|HK
+04000D2024A7D09A|追加飾物「騷靈艾路・紫靈」|HK
+04000D2024A7D09B|追加飾物「騷靈艾路・藍靈」|HK
+04000D2024A7D09C|追加飾物「騷靈艾路・綠靈」|HK
+04000D2024A7D09D|追加飾物「騷靈艾路・赤靈」|HK
+04000D2024A7D09E|追加貼圖套裝「日常虛無通組合」|HK
+04000D2024A7D09F|追加營地用具組合Vol.3|HK
+04000D2024A7D0A0|追加飾物「波衣龍貓裝飾球」|HK
+04000D2024A7D0A1|追加飾物「波衣龍貓γ裝飾球」|HK
+04000D2024A7D0A2|追加飾物「輕盈千羽蝶」|HK
+04000D2024A7D0A3|追加動作「鷺鷹龍騎乘休息」|HK
+04000D2024A7D0A4|追加動作「優雅下午茶時間」|HK
+04000D2024A7D0A5|追加動作組合Vol.8|HK
+04000D2024A7D0A6|飾物「艾路・巧克力薄荷」|HK
+04000D2024A7D0A7|飾物「艾路・草莓」|HK
+04000D2024A7D0A8|飾物「艾路・焦糖」|HK
+04000D2024A7D0A9|追加飾物「歡樂桃毛車」|HK
+04000D2024A7D0AA|隨從外觀裝備「蒼宙莫利巴系列」|HK
+04000D2024A7D0AB|追加飾物「踩球噗吱豬【雙色】」|HK
+04000D2024A7D0AC|追加飾物「踩球噗吱豬【黑白】」|HK
+04000D2024A7D0B4|追加獵人外觀裝備「宇宙機鎧系列」|HK
+04000D2024A7D0B5|追加鷺鷹龍裝飾「天機翼騎裝」|HK
+04000D2024A7D0B6|追加單手劍外觀「宇宙機鎧軍刀」|HK
+04000D2024A7D0B7|追加大劍外觀「宇宙機鎧巨劍」|HK
+04000D2024A7D0B8|追加太刀外觀「宇宙機鎧利刃」|HK
+04000D2024A7D0B9|追加雙劍外觀「宇宙機鎧雙翼」|HK
+04000D2024A7D0BA|追加長槍外觀「宇宙機鎧刺槍」|HK
+04000D2024A7D0BB|追加銃槍外觀「宇宙機鎧裂銃」|HK
+04000D2024A7D0BC|追加斬擊斧外觀「宇宙機鎧鈎斧」|HK
+04000D2024A7D0BD|追加充能斧外觀「宇宙機鎧兵裝」|HK
+04000D2024A7D0BE|追加大錘外觀「宇宙機鎧星殞」|HK
+04000D2024A7D0BF|追加操蟲棍外觀「宇宙機鎧銳棍」|HK
+04000D2024A7D0C0|追加狩獵笛外觀「宇宙機鎧加拉爾」|HK
+04000D2024A7D0C1|追加輕弩槍外觀「宇宙機鎧強弩」|HK
+04000D2024A7D0C2|追加重弩槍外觀「宇宙機鎧重砲」|HK
+04000D2024A7D0C3|追加弓外觀「宇宙機鎧聖箭」|HK
+04000D2024A7D0C4|追加飾物「宇宙機鎧核心」|HK
+04000D2024A7D0C5|追加拍照姿勢「策騎持武姿勢」|HK
+04000D2024A7D0C6|追加貼圖套裝「日常交流組合」|HK
+04000D2024A7D0C7|追加髮型「獵人奧莉維亞」|HK
+04000D2024A7D0C8|追加髮型「編輯者艾力克」|HK
+04000D2024A7D0C9|追加髮型「工匠維爾納」|HK
+04000D2024A7D0CA|追加飾物「搖晃寶寶・白籠」|HK
+04000D2024A7D0CB|追加飾物「搖晃寶寶・桃籠」|HK
+04000D2024A7D0CC|追加飾物「搖晃寶寶・藍籠」|HK
+04000D2024A7D0CD|追加飾物「搖晃寶寶・綠籠」|HK
+04000D2024A7D0CE|追加飾物「搖晃寶寶・紫籠」|HK
+04000D2024A7D0CF|追加飾物「搖晃寶寶・黑籠」|HK
+04000D2024A7D0D0|追加阿爾瑪服裝「閃耀尾毛裙襬鷺鷹龍裙」|HK
+04000D2024A7D0D1|追加艾力克服裝「奪目衣領鷺鷹龍全身衣」|HK
+04000D2024A7D0D2|追加潔瑪服裝「亮麗紅羽頭飾鷺鷹龍裙」|HK
+04000D2024A7D0D3|追加鷺鷹龍裝飾「聖白翼騎裝」|HK
+04000D2024A7D0D4|追加動作組合Vol.9|HK
+04000D2024A7D0D6|追加貼圖套裝「飛鳥隊問候組合」|HK
+04000D2024A7D0D7|追加飾物「踱步鷺鷹龍寶寶」|HK
+04000D2024A7D0D8|追加飾物「奔跑白貓」|HK
+04000D2024A7D0D9|追加飾物「奔跑胖白貓」|HK
+04000D2024A7D0DA|追加飾物「奔跑黑貓」|HK
+04000D2024A7D0DB|追加飾物「奔跑胖黑貓」|HK
+04000D2024A7D0DC|追加飾物「輕盈火龍氣球」|HK
+04000D2024A7D0DD|追加飾物「希望貓氣球」|HK
+04000D2024A7D0DE|追加飾物「鎖刃龍貓氣球」|HK
+04000D2024A7D0DF|追加飾物「沼噴龍貓氣球」|HK
+04000D2024A7D0E0|追加飾物「刺花蜘蛛貓氣球」|HK
+04000D2024A7D0E1|追加飾物「阿德絲氣球」|HK
+04000D2024A7D0E2|追加動作組合Vol.10|HK
+04000D2024A7D0E3|追加拍照姿勢「啟程姿勢1&2」|HK
+04000D2024A7D0E4|追加拍照姿勢「啟程姿勢3&4」|HK
+04000D2024A7D0E5|追加飾物「【KFC】雞桶艾路」|HK
+04000D2024A7D0E7|追加飾物「【KFC】上校艾路」|HK
+04000D2024A7D0E9|追加飾物「踩球噗吱豬【四季花】」|HK
+04000D2024A7D0F2|追加飾物「一蘭艾路・黑」|HK
+04000D2024A7D0F3|追加飾物「一蘭艾路・紅」|HK
+04000D2024A7D0F5|追加飾物「踩球噗吱豬【櫻花】」|HK
 04000D2024A7D0F6|Monster Hunter Wilds 外觀DLC組合|HK
+04000D2024A7D0F7|Monster Hunter Wilds 額外外觀DLC包|HK
+04000D2024A7D0F8|追加飾物「踩球噗吱豬【章魚燒】」|HK
 04000D9025B16000|Minecraft Dungeons II|HK
 04000D9025B17002|Minecraft Dungeons II 靈魂包|HK
-04000D9025B17003|DLC 1|HK
+04000D9025B17003|Minecraft Dungeons II:  轟鳴蟲覺醒|HK
 04000D9025B17004|DLC 2|US
 04000DD026A96000|Console Archives TOUKI DENSHOU ANGEL EYES|HK
 04000DE025BF6000|Arcade Archives 2 SPACE INVADERS PART II|HK
@@ -49321,6 +49517,7 @@ id|name|region
 0400135024684000|Console Archives Ninja-Kid II|HK
 040013C024128000|Atelier Ryza: Ever Darkness & the Secret Hideout DX|US
 040014702715A000|Let´s Sing ABBA|US
+04001490292C8000|似曾相識的「那些遊戲」都換火柴人當主角了，你真的能夠順利通關嗎？|HK
 0400151028F8E000|Beyond the Dark: Nightwatch Friend's Pass|US
 0400152025A96000|Arcade Archives 2 THE OUTFOXIES|HK
 040015A0295EC000|城堡躍進 (Castlebound)|HK
@@ -49328,6 +49525,7 @@ id|name|region
 04001640289CE000|KuloNiku: Bowl Up!|HK
 040016402A406000|世界のテーブルゲーム＆遊びコレクション60+|JP
 040016E025052000|Arcade Archives 2 GEE BEE|HK
+040016F02A26E000|Eriksholm: The Stolen Dream|US
 0400170029D6C000|Cotton Reboot!|HK
 0400172024E7A000|《鬥陣特攻®》|HK
 0400172024E7B002|卡斯提亞西語組合包：|HK
@@ -49350,6 +49548,7 @@ id|name|region
 0400181025036000|BIOHAZARD VILLAGE Z Version Gold Edition|JP
 0400181025037001|追加コンテンツ「特典ショップ全購入チケット」|JP
 040018A029702000|Arcade Archives 2 REZON|HK
+04001900240D4000|Hela：魔鼠無敵|HK
 040019C028C6E000|CloverPit|US
 040019C028C6F001|CloverPit: Unholy Fusion|US
 04001A1026538000|Psyvariar 3|HK
@@ -49446,7 +49645,7 @@ id|name|region
 040026802427E000|《波斯王子之重生者》The Rogue Prince of Persia|HK
 040027D028688000|Mind Diver / 潛意者|HK
 0400288028C8C000|Parkasaurus: Dinoluxe Edition|US
-040028D029056000|FINAL FANTASY VII REVELATION|JP
+040028D029056000|FINAL FANTASY VII REVELATION|GB
 040029202747A000|Balatro|HK
 0400299025B08000|Console Archives Doraemon|HK
 040029A01D3E0000|Nintendo GameCube™ – Nintendo Classics|US
@@ -49473,6 +49672,12 @@ id|name|region
 04002DC029198000|魔物之王 (Mamon King) For Nintendo Switch 2|HK
 04002E502935C000|《永恆空間 2：銀河版》（EVERSPACE 2 - Galactic Edition)|HK
 04002EC026F00000|Console Archives THE DRUG STORE|HK
+04002F4027F82000|陰の実力者になりたくて！　Phantom Echoes|JP
+04002F4027F83001|陰の実力者になりたくて！　Phantom Echoes　追加スキン「スライムスーツ/白（アルファ）」|JP
+04002F4027F83002|陰の実力者になりたくて！　Phantom Echoes　追加スキン「スライムスーツ/白（デルタ）」|JP
+04002F4027F83003|陰の実力者になりたくて！　Phantom Echoes　追加スキン「スライムスーツ/白（イプシロン）」|JP
+04002F4027F83004|陰の実力者になりたくて！　Phantom Echoes　追加スキン「スライムスーツ/白（ゼータ）」|JP
+04002F4027F83007|キャラクターパス Vol.1 購入特典 研究ポイント × 1,000|JP
 04002F5028CA4000|Dead Age 2|US
 04002FC02493E000|Outbound (車居綠活)|HK
 04002FC02493F001|Outbound ( 車居綠活) School Bus Adventures DLC|HK
@@ -49497,6 +49702,12 @@ id|name|region
 0400309024ECC000|Dream Shogi 4K|US
 040030D022A5A000|KINGDOM HEARTS HD 2.8 Final Chapter Prologue|US
 04003170238F0000|Valheim|HK
+0400318029A1C000|The Eminence in Shadow: Phantom Echoes|US
+0400318029A1D001|Additional Skin "White Slime Bodysuit (Alpha)"|US
+0400318029A1D002|Additional Skin "White Slime Bodysuit (Delta)"|US
+0400318029A1D003|Additional Skin "White Slime Bodysuit (Epsilon)"|US
+0400318029A1D004|Additional Skin "White Slime Bodysuit (Zeta)"|US
+0400318029A1D007|Character Pass Vol. 1 Purchase Bonus|US
 040031E029704000|Arcade Archives 2 SEICROSS|HK
 0400322024480000|Virtua Fighter 5 R.E.V.O. World Stage|HK
 0400322024481001|VF5 R.E.V.O. World Stage DLC 傳說組合包|HK
@@ -49510,6 +49721,7 @@ id|name|region
 040032B023CA4000|軌道雙子星|HK
 040032B023CA5001|《軌道雙子星》豪華版升級包|HK
 040033C029D9E000|The Convenience Store|US
+040033C02A002000|拍點劇場 - STEP THEATER|HK
 040033E0271EE000|Hello Kitty 派對樂園|HK
 0400340027A84000|Moros Protocol|US
 0400341027E14000|劍星™ 完全版|HK
@@ -49525,7 +49737,7 @@ id|name|region
 0400360024B26000|Console Archives Cool Boarders|HK
 04003610271C2000|Solarpunk|HK
 040036802A1E0000|The Spectrum Retreat: Redux|US
-04003690298B4000|닌자 베이스볼 리그맨 – 베이시스 로디드 (Ninja Baseball League Man - Bases Loaded)|KR
+04003690298B4000|棒球殺手 LEAGUE-MAN Bases Loaded (Ninja Baseball League-Man: Bases Loaded)|HK
 040036B0237FA000|魔女祇兵－The Witch of Luludidea－|HK
 040036C0287C2000|BioEden|HK
 040036E024882000|人中之龍 極３ / 人中之龍３外傳 Dark Ties|HK
@@ -49603,6 +49815,9 @@ id|name|region
 04003FC02485B003|スポンジ・ボブ：海の荒神たち――「Search for SquarePants」DLC|JP
 04003FC02485B004|スポンジ・ボブ：海の荒神たち――「Search for SquarePants Costume Pack」DLC|JP
 04003FC02485B005|スポンジ・ボブ：海の荒神たち――「Double Deluxe Costume Pack」DLC|JP
+04004040295C0000|Fate/EXTRA Record|JP
+04004040295C1005|「Fate/EXTRA」アレンジBGMパック|JP
+04004040295C1006|マイサーヴァント＆主人公 スペシャル衣装パック|JP
 0400408021236000|機甲戰魔 神話之裔|HK
 0400408021237001|機甲戰魔 神話之裔 特別裝備套組|HK
 0400408021237002|機甲戰魔 神話之裔 金屬裝備＜長槍＞ 女武神之志|HK
@@ -49735,6 +49950,7 @@ id|name|region
 04004D302590A000|CRISIS CORE –FINAL FANTASY VII– REUNION|US
 04004E8025EC4000|RuneScape: Dragonwilds 符文世界：龍之荒野|HK
 04004E8025EC5001|RuneScape: Dragonwilds - 豪華版升級|HK
+04004E9028034000|Console Archives HEAVY BARREL|HK
 04004EA0268B8000|Destroy All Humans!|US
 04004EA028F02000|ZERO PARADES: Director's Cut|US
 04004F70262B2000|Draw King|HK
@@ -49751,6 +49967,7 @@ id|name|region
 0400532026F19003|FINAL FANTASY RESONANCE Digital Deluxe Upgrade|US
 040053B027374000|大反派千金 莉莉的計略|HK
 040053B027375001|大反派千金 莉莉的計略 DIGITAL ART WORKS & MUSIC PLAYER|HK
+040053E027B16000|Remothered: Red Nun's Legacy|US
 0400543027FFC000|Graveyard Keeper 2|US
 0400543027FFD001|Graveyard Keeper 2 - Pre-Order Bonus|US
 040055102AE0A000|Carpet Cleaning Simulator|US
@@ -49911,6 +50128,7 @@ id|name|region
 040067A025F2D04B|GBVSR - 武器造型組合包「額外內容禮包3」|HK
 040067F027F54000|壁虎之神|HK
 0400686028654000|Old Coin Pusher Gaiden|HK
+040068702A154000|FARAWAY TRAIN 머나먼 열차|KR
 0400691028286000|雙點醫院：健康滿載合集 (Two Point Hospital: Full Health Collection)|HK
 04006940243CA000|Rise of the Tomb Raider: 20 Year Celebration|US
 040069C0299A4000|Arcade Archives 2 THUNDERCADE|HK
@@ -49938,6 +50156,8 @@ id|name|region
 04006B0029F68000|神射手丹: 包羅萬象事務所|HK
 04006B0029F69001|神射手丹 : 包羅萬象事務所：Hotshot DLC|HK
 04006B10291EE000|Ground Zero Hero|HK
+04006BC0292CA000|似曾相識的「那些遊戲」都換火柴人當主角了，你真的能夠順利通關嗎？2|HK
+04006BE02B260000|Aeterna Lucis|HK
 04006C5025F8A000|數碼寶貝物語 時空異客|HK
 04006C5025F8B001|數碼寶貝物語 時空異客 追加數碼寶貝＆章節組合包1「Alternate Dimension」|HK
 04006C5025F8B002|數碼寶貝物語 時空異客 追加數碼寶貝＆章節組合包2「飄揚的GAKU-RAN」|HK
@@ -50256,6 +50476,10 @@ id|name|region
 04008AC027588000|Console Archives Toujinmakyouden Hercules no eikou|HK
 04008B30270F2000|The Witch's Bakery|US
 04008B5027A3A000|Console Archives Mezase! SENKYU-OH|HK
+04008BA029E10000|헬 이즈 어스 (Hell Is Us)|KR
+04008BA029E11002|헬 이즈 어스 - 할로우 워커 팩 (Hell Is Us - Hollow Walker Pack)|KR
+04008BA029E11003|헬 이즈 어스 - 시크릿 코드 DLC (Hell Is Us - Secret Code)|KR
+04008BA029E11004|헬 이즈 어스 - Phol Guard 팩 (Hell is Us - Phol Guard Pack)|KR
 04008BC027350000|House Flipper 2 (房產達人2)|HK
 04008BC027351001|House Flipper 2 - Scooby-Doo DLC|HK
 04008BE0262BC000|FINAL FANTASY VII REBIRTH|US
@@ -50407,6 +50631,7 @@ id|name|region
 040099F026656000|異界揭蹤／ANOMALITH|HK
 040099F026657003|異界揭蹤／ANOMALITH 數位豪華版 DLC套組|HK
 040099F027C2C000|Teeto|HK
+04009A00272C0000|FARAWAY TRAIN 盡界的列車|HK
 04009A60272CA000|夢之形 (Shape of Dreams)|HK
 04009A8028A1A000|라타탄 (RATATAN)|KR
 04009A8028A1B002|라타탄 - 장비 및 액세서리 세트 (Ratatan - Equipment & Accessories Set)|KR
@@ -50441,9 +50666,11 @@ id|name|region
 0400A0C027CAA000|Arcade Archives 2 ARMADILLO RACING|HK
 0400A0D0246C6000|Console Archives CRAZY CLIMBER|HK
 0400A11027B18000|《萌怪造鎮日記》|HK
+0400A110293D0000|Arcade Archives 2 TECMO CUP|HK
 0400A1602843A000|I Am Your Beast|US
 0400A1B0289D4000|東方紅魔鄉：新典　～ the Embodiment of Scarlet Devil.|HK
 0400A1C028E96000|Arcade Archives 2 NINJA EMAKI|HK
+0400A2A0292CC000|關於似曾相識的「那些遊戲」都變得更精采刺激，讓火柴人瀕臨極限的這檔事。|HK
 0400A2B02653E000|Starship Troopers: Ultimate Bug War!|US
 0400A2B026600000|Devil May Cry 5 Devil Hunter Edition|HK
 0400A2B026601001|遊戲內解鎖套裝特別版|HK
@@ -50532,6 +50759,12 @@ id|name|region
 0400A78028A18000|NAMCO LEGENDARY Mountains|HK
 0400A79026B36000|Kena: Bridge of Spirits|HK
 0400A7F02896C000|Warhammer 40,000: Boltgun 2|HK
+0400A8002ADC2000|我想成為影之強者！Phantom Echoes|HK
+0400A8002ADC3001|我想成為影之強者！Phantom Echoes 追加外觀「史萊姆戰鬥裝束/白（阿爾法）」|HK
+0400A8002ADC3002|我想成為影之強者！Phantom Echoes 追加外觀「史萊姆戰鬥裝束/白（戴爾塔）」|HK
+0400A8002ADC3003|我想成為影之強者！Phantom Echoes 追加外觀「史萊姆戰鬥裝束/白（伊普西龍）」|HK
+0400A8002ADC3004|我想成為影之強者！Phantom Echoes 追加外觀「史萊姆戰鬥裝束/白（潔塔）」|HK
+0400A8002ADC3007|我想成為影之強者！Phantom Echoes 角色通行證 vol.1 購買特典|HK
 0400A8102411A000|女武神傳奇 (VALKYRIE SAGA)|HK
 0400A86024AF6000|MotoGP™26|HK
 0400A91026218000|凶亂魔界主義|HK
@@ -50804,6 +51037,7 @@ id|name|region
 0400BE102811E000|星之海 Sea of stars|HK
 0400BE601F38A000|《EA SPORTS™ Madden NFL 26》|HK
 0400BE70262DA000|System Shock|US
+0400BE702A086000|BOM BOM BOMBIAN|JP
 0400BEF0289D2000|킨키영무국|KR
 0400BFD0236DE000|小小夢魘3 試玩＆好友通行證 (Little Nightmares III - Free Trial & Friend's Pass)|HK
 0400C0302953C000|Arcade Archives 2 ELEVATOR ACTION|US
@@ -50897,6 +51131,7 @@ id|name|region
 0400C470236D710F|Accessory: "Fox Tail" in 2 Color Varieties|US
 0400C470236D712C|New Feature: "Set the theme song as background music!"|US
 0400C4A0291EA000|Silver Pines|HK
+0400C4D029710000|Hela：ちいさなねずみと魔法の森|JP
 0400C59027562000|Console Archives Firework Thrower Kantaro's 53 Stations of the Tokaido|HK
 0400C610260F8000|超新時空ゲイム ネプテューヌ∞(アンリミテッド)|JP
 0400C610260F9001|ネプテューヌ∞ 追加DLC 第1弾|JP
@@ -50916,6 +51151,7 @@ id|name|region
 0400C800247DF004|《海綿寶寶：海洋巨頭之亂》 - Search for SquarePants Costume Pack DLC|HK
 0400C800247DF005|《海綿寶寶：海洋巨頭之亂》- Double Deluxe Costume Pack DLC|HK
 0400C8B028F8C000|SULFUR|HK
+0400C8C02A45A000|猴子大作戰：雙人合作滑鼠動作遊戲|HK
 0400C94027292000|Observer: System Redux|US
 0400C94028BC4000|ウィッチャー３　ワイルドハント　リマスター|JP
 0400C94028BC5005|(EN) ウィッチャー３　ワイルドハント　リマスター 言語パック|JP
@@ -50953,6 +51189,9 @@ id|name|region
 0400CE7022F4B007|配給品・特技書詰め合わせ|JP
 0400CE7022F4B008|配給品・必携道具詰め合わせ|JP
 0400CE7022F4B009|配給品・必携道具詰め合わせ（軽量版）|JP
+0400CEB02986E000|Fate/EXTRA Record|GB
+0400CEB02986F005|Fate/EXTRA Arranged BGM Pack|GB
+0400CEB02986F006|Servant and Player Special Outfits Bundle|GB
 0400CF702589C000|Warframe|HK
 0400CFB023AB2000|RUSHING BEAT X: Return Of Brawl Brothers|JP
 0400CFD024FFC000|進擊的巨人３|HK
@@ -50998,9 +51237,13 @@ id|name|region
 0400D28024076000|古神的呼喚|HK
 0400D30025242000|Arcade Archives 2 BOMB BEE|HK
 0400D3F029270000|Gobliiins Collection|US
+0400D4002877C000|磕磕絆絆圓舞曲|HK
 0400D4201C6EA000|瑪利歐網球 狂熱|HK
 0400D48029C80000|騎士盤騎士|HK
 0400D5302788C000|雙人成行 (It Takes Two)|HK
+0400D66029B88000|Fate/EXTRA Record|KR
+0400D66029B89005|「Fate/EXTRA」 어레인지 BGM 팩|KR
+0400D66029B89006|마이 서번트 ＆ 주인공 스페셜 의상 팩|KR
 0400D68027B20000|DayZ: Cool Edition|US
 0400D690243DC000|鐵甲少女|HK
 0400D690243DD064|服裝「來交換制服吧！」|HK
@@ -51049,6 +51292,10 @@ id|name|region
 0400D690243DD110|配件「狐狸尾巴毛絨」3色套組|HK
 0400D690243DD12C|追加功能「將主題曲設為BGM吧！」|HK
 0400D7302662E000|Heave Ho 2|HK
+0400D7602982A000|Fate/EXTRA Record|US
+0400D7602982B001|My Servant Outfit Set|US
+0400D7602982B005|Fate/EXTRA Arranged BGM Pack|US
+0400D7602982B006|Servant and Player Special Outfits Bundle|US
 0400D7E029058000|FINAL FANTASY VII REVELATION|HK
 0400D85028BD0000|Sword of the Sea|HK
 0400D8D02466E000|Console Archives TERRA CRESTA|HK
@@ -51164,6 +51411,9 @@ id|name|region
 0400E7D0239DC000|Mortal Kombat: Legacy Kollection|US
 0400E86027798000|《Moss：失落的遺物》（Moss: The Forgotten Relic)|HK
 0400E88025B1A000|Star Fox (星際火狐)|HK
+0400E89029BFC000|Fate/EXTRA Record|HK
+0400E89029BFD005|《Fate/EXTRA》改編 BGM 音樂輯|HK
+0400E89029BFD006|Fate/EXTRA Record 個人從者＆主角特別服裝組合包|HK
 0400E8D0265C8000|FINAL FANTASY X/X-2 HD Remaster|HK
 0400E900246AA000|Console Archives NOBUNAGA’S AMBITION II|HK
 0400E98025DE4000|OPUS：心相吾山|HK
