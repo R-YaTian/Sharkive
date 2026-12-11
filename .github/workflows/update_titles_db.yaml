@@ -53,15 +53,22 @@ jobs:
           python nut.py --import-region HK --language zh
           python nut.py --export titles_db.csv
 
-      - name: Commit and push the database if changed
+      - name: Update sqlite3 database
+        env:
+          PYTHONUTF8: '1'
         run: |
           cp nut/titles_db.csv db/titles_db.csv
+          python update_titles_db.py --source-dir db
+
+      - name: Commit and push the database if changed
+        run: |
           git add -- db/titles_db.csv
-          if git diff --cached --quiet -- db/titles_db.csv; then
+          git add -- db/titles_db.sqlite3
+          if git diff --cached --quiet -- db/titles_db.csv && git diff --cached --quiet -- db/titles_db.sqlite3; then
             echo "The titles database is already up to date."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update titles_db.csv [ci skip]'
+          git commit -m 'Update titles_db.csv and titles_db.sqlite3 [ci skip]'
           git push origin "HEAD:refs/heads/$DATABASE_BRANCH"
