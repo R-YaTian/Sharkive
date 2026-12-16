@@ -14,7 +14,17 @@ CHEAT_BUILDID_BLACKLIST = {
     "0100CDC013238000": ["BFD5BD430097654C", "54DE72AFB1AFCC43"],
     "010015600EFB6000": ["DC72232650D79885"],
     "01000CE00CBB8000": ["FE248225DAB0BC4A"],
-    "01006C300E9F0000": ["6B54B4BE4B1771F4"]
+    "01006C300E9F0000": ["6B54B4BE4B1771F4"],
+    "0100ABF008968000": ["0123456789ABCDEF"],
+    "01007EA015520000": ["018f3a9582c69140"],
+    "01005EA01C0FC000": ["CF18321E388FE490", "D91C67509C6AED8D"],
+    "0100B28014132000": ["5AD84EFD9D28FDDE"],
+    "0100720008ED2000": ["FE906F0365D9DCFE"],
+    "010056901ED1A000": ["BA5C311BACCD1480", "FE3816FA8946E340"],
+    "010006800E13A000": ["FA302AD3E2CCA94B"],
+    "010050F00BC1A000": ["FB4239AA962B429B"],
+    "010051C0134F8000": ["FBE93AAAA4C11567"],
+    "0100A3501946E000": ["FDFA9A52DFA8D915"],
 }
 
 
@@ -167,14 +177,18 @@ def merge_cheats(src_dir, dest_dir):
                 # warnings.append(msg)
                 continue
 
-            dest_title_dir = dest_switch_dir / title_dir.name
+            # Merge update cheats into the base game's Title ID directory.
+            if folder_name[-3] == "8":
+                folder_name = folder_name[:-3] + "0" + folder_name[-2:]
+
+            dest_title_dir = dest_switch_dir / folder_name
             if not dest_title_dir.exists():
                 dest_title_dir.mkdir(parents=True, exist_ok=True)
 
             dest_cheats_dir = dest_title_dir / "cheats"
             if not dest_cheats_dir.exists():
                 dest_cheats_dir.mkdir(parents=True, exist_ok=True)
-                print(f"Created folder: {title_dir.name}/cheats")
+                print(f"Created folder: {folder_name}/cheats")
 
             for file_path in src_cheats_dir.iterdir():
                 if not file_path.is_file():
@@ -194,6 +208,13 @@ def merge_cheats(src_dir, dest_dir):
                     if is_hex and len(name_without_ext) != 64:
                         msg = f"  Warning: File '{file_path.name}' (without extension) length is not 16 characters, skipped"
                         warnings.append(msg)
+                    continue
+
+                if name_without_ext.startswith("0100"):
+                    warnings.append(
+                        f"  Warning: Suspicious cheat file '{title_dir.name}/cheats/{file_path.name}' "
+                        "has a build ID starting with 0100, skipped"
+                    )
                     continue
 
                 # Skip title cheat files whose build ID matches the title ID

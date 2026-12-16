@@ -4,6 +4,7 @@ from itertools import groupby
 from tkinter import font
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
+from title_storage import default_database, open_database
 
 
 PAGE = 100
@@ -19,6 +20,7 @@ MESSAGES = {
     "name": ("名称", "名稱", "Name"),
     "region": ("地区", "地區", "Region"),
     "version": ("版本", "版本", "Version"),
+    "unclassified": ("未分类", "未分類", "Unclassified"),
     "date": ("补丁日期", "更新日期", "Patch date"),
     "short": ("短 Build ID", "短 Build ID", "Short Build ID"),
     "full": ("完整 Build ID", "完整 Build ID", "Full Build ID"),
@@ -114,11 +116,13 @@ class Viewer:
         for tree in (self.titles, self.details):
             for key in tree["columns"]:
                 tree.heading(key, text=self.tr(key))
+        if self.details.exists("-1"):
+            self.details.set("-1", "version", self.tr("unclassified"))
         self.update_status()
 
     def choose(self):
         path = filedialog.askopenfilename(parent=self.root, title=self.tr("open"),
-                                          filetypes=[("SQLite", "*.sqlite3 *.sqlite *.db"),
+                                          filetypes=[("SQLite / XZ", "*.xz *.sqlite3 *.sqlite *.db"),
                                                      (self.tr("files"), "*")])
         if path:
             self.open(Path(path))
@@ -126,10 +130,10 @@ class Viewer:
     def open(self, path):
         db = None
         try:
-            db = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
+            db = open_database(path)
             db.execute("SELECT title_id,name,region FROM titles LIMIT 0")
             db.execute(DETAILS, ("",))
-        except sqlite3.Error as error:
+        except (OSError, sqlite3.Error) as error:
             if db:
                 db.close()
             messagebox.showerror(self.tr("error"), str(error), parent=self.root)
@@ -190,8 +194,9 @@ class Viewer:
             for (version, day), group in groupby(rows, key=lambda row: row[:2]):
                 builds = list(group)
                 short = ", ".join(row[2] for row in builds if row[2]) or "—"
-                full = ", ".join(row[3] for row in builds if row[3]) or "—"
-                self.details.insert("", "end", values=(version, day or "—", short, full))
+                full = ", ".join(row[3] if row[3] and len(row[3]) == 64 else "—" for row in builds)
+                label = self.tr("unclassified") if version == -1 else version
+                self.details.insert("", "end", iid=str(version), values=(label, day or "—", short, full))
                 for column, value in zip(widths, (short, full)):
                     widths[column] = max(widths[column], cell_font.measure(value) + 20)
             for column, width in widths.items():
@@ -206,7 +211,7 @@ class Viewer:
 if __name__ == "__main__":
     root = tk.Tk()
     viewer = Viewer(root)
-    default = Path(__file__).resolve().parent / "db" / "titles_db.sqlite3"
+    default = default_database(Path(__file__).resolve().parent / "db")
     if default.is_file():
         viewer.open(default)
     root.mainloop()
